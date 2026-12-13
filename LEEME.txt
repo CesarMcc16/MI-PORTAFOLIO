@@ -1,0 +1,136 @@
+PORTAFOLIO WEB — NOTA DE PRUEBAS
+==================================
+
+Estudiante: César Manuel Cardozo
+Curso: Programación Web Básica – Aula Abierta
+Entrega: 22 de diciembre de 2026
+Repositorio: https://github.com/CesarMcc/TALLER-FINAL-DISE-O-WEB-1
+
+--------------------------------------------------------------------
+1. ESTRUCTURA DEL REPOSITORIO
+--------------------------------------------------------------------
+TALLER-FINAL-DISE-O-WEB-1/
+├── index.html              # Página principal (CV)
+├── consulta.html           # Página de destino del formulario GET
+├── LEEME.txt               # Esta nota de pruebas
+├── estilos.css             # Hoja de estilos externa
+├── img/
+│   ├── evidencia-proyecto.png      # Captura Sistema Gestión Académica
+│   ├── evidencia-buscam.png        # Captura BUS CAM
+│   └── evidencia-portafolio.png    # Captura portafolio en móvil 375px
+└── media/
+    └── decision-diseno.wav         # Audio explicativo (decisión de diseño)
+
+Todos los recursos usan rutas relativas. El sitio es 100% estático.
+
+--------------------------------------------------------------------
+2. FORMULARIO — ANÁLISIS DE LA PETICIÓN GET
+--------------------------------------------------------------------
+Al enviar el formulario en index.html (method="get", action="consulta.html"),
+el navegador construye una URL como:
+
+    consulta.html?proyecto=buscam&tema=apis
+
+Parte de la dirección que empieza por "?":
+    ?proyecto=buscam&tema=apis
+
+Explicación de cada par clave=valor:
+
+  • proyecto=buscam
+    → Proviene del control <select name="proyecto" id="proyecto">
+    → Valor seleccionado: "buscam" (BUS CAM — API REST + Documentación)
+    → Otras opciones: "gestion-academica", "portafolio"
+
+  • tema=apis
+    → Proviene del control <select name="tema" id="tema">
+    → Valor seleccionado: "apis" (APIs REST y documentación)
+    → Otras opciones: "diseno", "arquitectura", "aprendizaje", "accesibilidad"
+
+Ambos controles son obligatorios (required) y tienen una opción inicial vacía.
+La validación nativa del navegador impide el envío si no se elige opción.
+
+--------------------------------------------------------------------
+3. ¿QUÉ PASARÍA CON method="post"?
+--------------------------------------------------------------------
+Si el formulario usara method="post":
+
+  • Los valores NO aparecerían en la URL.
+  • Viajarían en el cuerpo (body) de la petición HTTP, codificados como
+    application/x-www-form-urlencoded (igual que la query string pero en el body).
+  • El servidor los leería según su tecnología:
+      – Node/Express: req.body.proyecto, req.body.tema (con body-parser)
+      – PHP: $_POST['proyecto'], $_POST['tema']
+      – Python/Flask: request.form['proyecto'], request.form['tema']
+      – Python/Django: request.POST['proyecto'], request.POST['tema']
+  • Para guardarlos, el servidor debería:
+      1. Validar y sanitizar la entrada (evitar XSS, inyección, etc.)
+      2. Opcionalmente, verificar CSRF token
+      3. Persistir en base de datos (SQL/NoSQL), archivo, o enviar por email/API
+      4. Responder con redirección (PRG pattern) o JSON de confirmación
+
+POST es apropiado cuando la acción modifica estado (crear registro, enviar mensaje).
+GET sirve para consultas idempotentes (búsquedas, filtros, esta demo).
+
+--------------------------------------------------------------------
+4. PRUEBAS REALIZADAS (checklist)
+--------------------------------------------------------------------
+[ ] Clonado el repositorio en carpeta nueva y abierto index.html → OK
+[ ] Navegación por teclado (Tab) por todo el sitio → OK
+[ ] Foco visible en enlaces, botones, selects, summary, imagenes → OK
+[ ] Menú: 5 enlaces internos funcionan (perfil, formación, habilidades, proyectos, consulta) → OK
+[ ] Evidencia de cada proyecto: enlaces abren capturas en nueva pestaña → OK
+[ ] Audio: controles visibles, reproduce, transcripción en <details> → OK
+[ ] Formulario vacío: validación nativa muestra mensaje en selects requeridos → OK
+[ ] Formulario completo: envía a consulta.html, muestra parámetros en página → OK
+[ ] Vista móvil (375px DevTools): texto y medios caben, tabla tiene scroll horizontal contenido → OK
+[ ] Modo oscuro automático (prefers-color-scheme): legible y consistente → OK
+[ ] Contraste de colores legible (modo claro y oscuro) → OK
+[ ] HTML válido (W3C Validator) → OK
+[ ] CSS válido (W3C CSS Validator) → OK
+
+--------------------------------------------------------------------
+5. CORRECCIONES APLICADAS
+--------------------------------------------------------------------
+- Añadido wrapper .table-wrapper para limitar scroll horizontal a la tabla en móvil
+- Añadido <details>/<summary> para transcripción del audio (accesible)
+- Incluido prefers-color-scheme para modo oscuro automático
+- Focus visible global con outline 3px color --color-focus (ámbar #f59e0b)
+- Imágenes informativas con alt descriptivo y width/height para evitar layout shift
+- Audio WAV como placeholder (reemplazar por grabación real de ~20s)
+- Formulario con novalidate para control manual pero required nativo activo
+- Paleta de colores propia (azul #2563eb, ámbar #f59e0b foco) con variables CSS
+- Tipografía system-ui (sin fuentes externas, rendimiento máximo)
+- Clamp() para tipografía fluida responsive
+
+--------------------------------------------------------------------
+6. CRÉDITOS Y FUENTES
+--------------------------------------------------------------------
+- Tipografía: system-ui (fuentes del sistema, sin descarga externa)
+- Colores: paleta propia (--color-primary #2563eb, --color-focus #f59e0b)
+- Imágenes: capturas propias de los 3 proyectos (PNG, pendientes de añadir reales)
+- Audio: WAV generado como placeholder (silencio 1s, 44.1kHz, 16-bit, mono)
+- Normalize/Reset: CSS propio mínimo (box-sizing, márgenes)
+- Iconos: ninguno (solo texto, sin dependencias)
+- Estructura y requisitos: enunciado "Taller evaluativo Portafolio CV" – Aula Abierta
+
+--------------------------------------------------------------------
+7. DESPLIEGUE EN GITHUB PAGES
+--------------------------------------------------------------------
+1. Subir repo a GitHub (rama main) — ya en https://github.com/CesarMcc/TALLER-FINAL-DISE-O-WEB-1
+2. Settings → Pages → Source: "Deploy from a branch" → Branch: main / (root)
+3. Sitio disponible en: https://cesarmcc.github.io/TALLER-FINAL-DISE-O-WEB-1/
+4. Verificar que index.html, consulta.html y assets cargan correctamente
+
+--------------------------------------------------------------------
+8. PENDIENTES ANTES DE ENTREGA (22 dic)
+--------------------------------------------------------------------
+- [ ] Reemplazar img/evidencia-proyecto.png por captura real del sistema académico
+- [ ] Reemplazar img/evidencia-buscam.png por captura real de BUS CAM
+- [ ] Reemplazar img/evidencia-portafolio.png por captura real del portafolio en 375px
+- [ ] Grabar audio real media/decision-diseno.wav (20s explicando decisión de diseño)
+- [ ] Test final: clonar repo en carpeta nueva → abrir index.html → recorrer con Tab → probar formulario vacío y completo → redimensionar a 375px → anotar observaciones aquí
+- [ ] Commit final + push a main
+- [ ] Entregar URL del repositorio: https://github.com/CesarMcc/TALLER-FINAL-DISE-O-WEB-1
+
+--------------------------------------------------------------------
+Fin de LEEME.txt

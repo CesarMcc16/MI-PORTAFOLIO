@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consulta recibida — Portafolio César Cardozo</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header>
+        <h1>Consulta de demostración</h1>
+        <p>Esta página muestra los valores recibidos vía <code>GET</code> desde el formulario del portafolio.</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html#perfil">Perfil</a></li>
+            <li><a href="index.html#formacion">Formación</a></li>
+            <li><a href="index.html#habilidades">Habilidades</a></li>
+            <li><a href="index.html#proyectos">Proyectos</a></li>
+            <li><a href="index.html#consulta">Consulta</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Resultado de la prueba</h2>
+            <p id="resultado">Cargando parámetros…</p>
+
+            <h3>Explicación</h3>
+            <p>Al enviar el formulario en <code>index.html</code> con <code>method="get"</code> y <code>action="consulta.html"</code>, el navegador construye una URL como:</p>
+            <pre><code>consulta.html?proyecto=buscam&tema=apis</code></pre>
+            <p>Cada par <code>clave=valor</code> corresponde a un control del formulario:</p>
+            <ul>
+                <li><strong>proyecto</strong> → viene del <code>&lt;select name="proyecto"&gt;</code> (el proyecto elegido)</li>
+                <li><strong>tema</strong> → viene del <code>&lt;select name="tema"&gt;</code> (el tema de interés elegido)</li>
+            </ul>
+
+            <h3>¿Qué pasaría con <code>POST</code>?</h3>
+            <p>Si el formulario usara <code>method="post"</code>:</p>
+            <ul>
+                <li>Los valores <strong>no aparecerían en la URL</strong>; viajarían en el cuerpo de la petición HTTP (<code>request body</code>).</li>
+                <li>El servidor (Node, PHP, Python, etc.) los leería desde <code>req.body</code>, <code>$_POST</code>, <code>request.form</code>, etc.</li>
+                <li>Para guardarlos, el servidor debería: validar y sanitizar la entrada, y luego persistirlos en una base de datos, archivo, o enviarlos por email/API.</li>
+                <li><code>POST</code> es apropiado cuando la acción modifica estado (crear registro, enviar mensaje), mientras que <code>GET</code> sirve para consultas idempotentes (búsquedas, filtros).</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p><a href="index.html">← Volver al portafolio</a></p>
+        <p>&copy; 2026 César Manuel Cardozo. Portafolio para <em>Programación Web Básica</em> – Aula Abierta.</p>
+    </footer>
+
+    <script>
+        // Mostrar los parámetros recibidos en la URL
+        const params = new URLSearchParams(window.location.search);
+        const proyecto = params.get('proyecto');
+        const tema = params.get('tema');
+
+        const resultado = document.getElementById('resultado');
+        if (proyecto && tema) {
+            const labels = {
+                proyecto: {
+                    'gestion-academica': 'Sistema Gestión Académica (POO + MySQL)',
+                    'buscam': 'BUS CAM (API REST + Documentación)',
+                    'portafolio': 'Portafolio Web Personal'
+                },
+                tema: {
+                    'diseno': 'Diseño e interfaz',
+                    'arquitectura': 'Arquitectura y base de datos',
+                    'apis': 'APIs REST y documentación',
+                    'aprendizaje': 'Proceso de aprendizaje',
+                    'accesibilidad': 'Accesibilidad y usabilidad'
+                }
+            };
+            resultado.innerHTML = `
+                <strong>Proyecto seleccionado:</strong> ${labels.proyecto[proyecto] || proyecto}<br>
+                <strong>Tema de interés:</strong> ${labels.tema[tema] || tema}
+            `;
+        } else {
+            resultado.textContent = 'No se recibieron parámetros válidos. Prueba enviando el formulario desde el portafolio.';
+        }
+    </script>
+</body>
+</html>
