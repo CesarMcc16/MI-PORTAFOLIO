@@ -29,7 +29,7 @@
 
             <h3>Explicación</h3>
             <p>Al enviar el formulario en <code>index.html</code> con <code>method="get"</code> y <code>action="consulta.html"</code>, el navegador construye una URL como:</p>
-            <pre><code>consulta.html?proyecto=buscam&tema=apis</code></pre>
+            <pre><code>consulta.html?proyecto=login-api&tema=apis</code></pre>
             <p>Cada par <code>clave=valor</code> corresponde a un control del formulario:</p>
             <ul>
                 <li><strong>proyecto</strong> → viene del <code>&lt;select name="proyecto"&gt;</code> (el proyecto elegido)</li>
@@ -62,9 +62,9 @@
         if (proyecto && tema) {
             const labels = {
                 proyecto: {
-                    'gestion-academica': 'Sistema Gestión Académica (POO + MySQL)',
-                    'buscam': 'BUS CAM (API REST + Documentación)',
-                    'portafolio': 'Portafolio Web Personal'
+                    'login-api': 'Sistema Login + API REST (PHP/MySQL) — Principal',
+                    'enviapython': 'ENVIAPYTHON — Sistema Envíos (Python CLI)',
+                    'citas-frontend': 'Citas Médicas Frontend (HTML/CSS/JS)'
                 },
                 tema: {
                     'diseno': 'Diseño e interfaz',
