@@ -11,7 +11,7 @@
 <body>
     <header>
         <h1>CesarMcc - Desarrollador de Software en Proceso.</h1>
-        <p>Apasionado de la tecnología y la resolución de problemas.</p>
+        <p>Apasionado de la tecnología y la Resolución de Problemas.</p>
     </header>
 
     <nav>
@@ -93,7 +93,7 @@
             <article class="proyecto-principal">
                 <h3>Sistema Login + API REST (PHP/MySQL)</h3>
                 <p class="proyecto-badge">Proyecto principal — Certificación Bookcam</p>
-                
+
                 <p><strong>Objetivo:</strong> API REST completa de autenticación (registro, login, tokens, recuperación
                     de contraseña) con frontend de demostración.</p>
                 <p><strong>Mi aporte:</strong> Backend PHP sin frameworks (PDO, prepared statements, bcrypt, tokens
@@ -107,11 +107,12 @@
                     <video controls preload="metadata" poster="img/login-poster.jpg" width="600" height="400">
                         <source src="media/login-demo.webm" type="video/webm">
                         <source src="media/login-demo.mp4" type="video/mp4">
-                        Tu navegador no soporta video HTML5. 
-                        <a href="media/login-demo.mp4" download>Descargar video MP4</a> 
+                        Tu navegador no soporta video HTML5.
+                        <a href="media/login-demo.mp4" download>Descargar video MP4</a>
                         o <a href="media/login-demo.webm" download>WebM</a>.
                     </video>
-                    <figcaption>Figura 1. Demostración del Sistema Login: registro, inicio de sesión, dashboard y recuperación de contraseña.</figcaption>
+                    <figcaption>Figura 1. Demostración del Sistema Login: registro, inicio de sesión, dashboard y
+                        recuperación de contraseña.</figcaption>
                 </figure>
 
                 <!-- TRANSCRIPCIÓN ACCESIBLE -->
@@ -121,13 +122,22 @@
                         <p><strong>Duración:</strong> ~20 segundos</p>
                         <p><strong>Contenido:</strong></p>
                         <ol>
-                            <li><strong>0:00–0:05</strong> — Pantalla de bienvenida con logo y botones "Iniciar Sesión" / "Registrarse".</li>
-                            <li><strong>0:05–0:10</strong> — Registro de nuevo usuario: ingreso de usuario, email, contraseña; envío a <code>/api.php</code> acción <code>registrar</code>; respuesta JSON con ID creado.</li>
-                            <li><strong>0:10–0:15</strong> — Login: credenciales correctas → token JWT-style de 64 chars generado con <code>random_bytes(32)</code>; redirección a dashboard personalizado.</li>
-                            <li><strong>0:15–0:20</strong> — Dashboard: mensaje "Bienvenido, [usuario]", token de sesión visible, estado "Conectado" con pulso verde, botón "Cerrar Sesión".</li>
-                            <li><strong>Extra (no mostrado)</strong> — Flujo de recuperación: email → código 6 dígitos → nueva contraseña → hash bcrypt actualizado.</li>
+                            <li><strong>0:00–0:05</strong> — Pantalla de bienvenida con logo y botones "Iniciar Sesión"
+                                / "Registrarse".</li>
+                            <li><strong>0:05–0:10</strong> — Registro de nuevo usuario: ingreso de usuario, email,
+                                contraseña; envío a <code>/api.php</code> acción <code>registrar</code>; respuesta JSON
+                                con ID creado.</li>
+                            <li><strong>0:10–0:15</strong> — Login: credenciales correctas → token JWT-style de 64 chars
+                                generado con <code>random_bytes(32)</code>; redirección a dashboard personalizado.</li>
+                            <li><strong>0:15–0:20</strong> — Dashboard: mensaje "Bienvenido, [usuario]", token de sesión
+                                visible, estado "Conectado" con pulso verde, botón "Cerrar Sesión".</li>
+                            <li><strong>Extra (no mostrado)</strong> — Flujo de recuperación: email → código 6 dígitos →
+                                nueva contraseña → hash bcrypt actualizado.</li>
                         </ol>
-                        <p><strong>Decisiones técnicas destacadas:</strong> endpoint único <code>api.php?accion=...</code>, passwords con <code>password_hash()</code> (bcrypt), tokens criptográficamente seguros, CORS abierto para desarrollo, prepared statements en todo SQL.</p>
+                        <p><strong>Decisiones técnicas destacadas:</strong> endpoint único
+                            <code>api.php?accion=...</code>, passwords con <code>password_hash()</code> (bcrypt), tokens
+                            criptográficamente seguros, CORS abierto para desarrollo, prepared statements en todo SQL.
+                        </p>
                     </div>
                 </details>
 
@@ -136,7 +146,8 @@
                         Ver repositorio en GitHub →
                     </a>
                     <span class="separador">·</span>
-                    <a href="https://github.com/CesarMcc16/login-api-bookcam/blob/main/README.md" target="_blank" rel="noopener">
+                    <a href="https://github.com/CesarMcc16/login-api-bookcam/blob/main/README.md" target="_blank"
+                        rel="noopener">
                         Ver README (guía instalación + endpoints)
                     </a>
                 </p>
@@ -152,15 +163,17 @@
                 <p><strong>Resultado:</strong> Sistema funcional, código limpio, modular, listo para extender con BD o
                     GUI.</p>
                 <figure>
-                    <img src="img/evidencia-enviapython.svg" 
-                         alt="Captura de la consola ENVIAPYTHON mostrando menú principal, registro de envío y estadísticas por zona"
-                         width="600" height="400">
-                    <figcaption>Figura 2. Vista de la consola ENVIAPYTHON con menú interactivo y reporte de estadísticas.</figcaption>
+                    <img src="img/evidencia-enviapython.svg"
+                        alt="Captura de la consola ENVIAPYTHON mostrando menú principal, registro de envío y estadísticas por zona"
+                        width="600" height="400">
+                    <figcaption>Figura 2. Vista de la consola ENVIAPYTHON con menú interactivo y reporte de
+                        estadísticas.</figcaption>
                 </figure>
                 <p class="enlaces-proyecto">
                     <a href="img/evidencia-enviapython.svg" target="_blank" rel="noopener">Ver captura en grande →</a>
                     <span class="separador">·</span>
-                    <a href="https://github.com/CesarMcc16/enviapython-cli" target="_blank" rel="noopener">Ver repositorio →</a>
+                    <a href="https://github.com/CesarMcc16/enviapython-cli" target="_blank" rel="noopener">Ver
+                        repositorio →</a>
                 </p>
             </article>
 
@@ -174,15 +187,18 @@
                 <p><strong>Resultado:</strong> UI profesional, accesible, mobile-first, código escalable y mantenible.
                 </p>
                 <figure>
-                    <img src="img/evidencia-citas-frontend.svg" 
+                    <img src="img/evidencia-citas-frontend.svg"
                         alt="Captura del dashboard de citas médicas: grid responsive de tarjetas con avatar, especialidad, fecha y detalles expandidos"
                         width="600" height="400">
-                    <figcaption>Figura 3. Dashboard de citas médicas con CSS Grid auto-fill y tarjetas hover-animadas.</figcaption>
+                    <figcaption>Figura 3. Dashboard de citas médicas con CSS Grid auto-fill y tarjetas hover-animadas.
+                    </figcaption>
                 </figure>
                 <p class="enlaces-proyecto">
-                    <a href="img/evidencia-citas-frontend.svg" target="_blank" rel="noopener">Ver captura en grande →</a>
+                    <a href="img/evidencia-citas-frontend.svg" target="_blank" rel="noopener">Ver captura en grande
+                        →</a>
                     <span class="separador">·</span>
-                    <a href="https://github.com/CesarMcc16/citas-medicas-frontend" target="_blank" rel="noopener">Ver repositorio →</a>
+                    <a href="https://github.com/CesarMcc16/citas-medicas-frontend" target="_blank" rel="noopener">Ver
+                        repositorio →</a>
                 </p>
             </article>
         </section>
@@ -220,7 +236,8 @@
     <footer>
         <p>&copy; 2026 César Manuel Cardozo. Portafolio para <em>Programación Web Básica</em> – Aula Abierta.</p>
         <p><a href="https://github.com/CesarMcc16" target="_blank" rel="noopener">GitHub: @CesarMcc16</a> · <a
-                href="https://github.com/CesarMcc16/TALLER-FINAL-DISE-O-WEB-1" target="_blank" rel="noopener">Repositorio
+                href="https://github.com/CesarMcc16/TALLER-FINAL-DISE-O-WEB-1" target="_blank"
+                rel="noopener">Repositorio
                 de este proyecto</a></p>
     </footer>
 </body>
