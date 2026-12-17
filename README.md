@@ -2,8 +2,8 @@
 
 > **Proyecto final** — *Programación Web Básica* (Aula Abierta)  
 > **Entrega:** 22 de diciembre de 2026  
-> **Repositorio:** https://github.com/CesarMcc16/mi-portafolio-personal  
-> **Sitio live:** https://cesarmcc16.github.io/mi-portafolio-personal/
+> **Repositorio:** https://github.com/CesarMcc16/MI-PORTAFOLIO  
+> **Sitio live:** https://cesarmcc16.github.io/MI-PORTAFOLIO/
 
 ---
 
@@ -98,7 +98,7 @@ Este proyecto está configurado para **deploy automático en GitHub Pages**:
 - Cada `push` a `main` actualiza el sitio automáticamente (1-2 min)
 
 ### 4. Verificar
-- En Settings → Pages verás: **"Your site is live at https://cesarmcc16.github.io/mi-portafolio-personal/"**
+- En Settings → Pages verás: **"Your site is live at https://cesarmcc16.github.io/MI-PORTAFOLIO/"**
 
 ---
 
@@ -148,7 +148,7 @@ El archivo [`LEEME.txt`](LEEME.txt) incluye:
 📍 Medellín, Colombia  
 
 - **GitHub:** [@CesarMcc16](https://github.com/CesarMcc16)
-- **Portafolio:** https://cesarmcc16.github.io/mi-portafolio-personal/
+- **Portafolio:** https://cesarmcc16.github.io/MI-PORTAFOLIO/
 
 ---
 
