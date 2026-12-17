@@ -1,12 +1,4 @@
-PORTAFOLIO WEB — NOTA DE PRUEBAS
-==================================
 
-Estudiante: César Manuel Cardozo
-Curso: Programación Web Básica – Aula Abierta
-Entrega: 22 de diciembre de 2026
-Repositorio: https://github.com/CesarMcc16/TALLER-FINAL-DISE-O-WEB-1
-
---------------------------------------------------------------------
 1. ESTRUCTURA DEL REPOSITORIO
 --------------------------------------------------------------------
 TALLER-FINAL-DISE-O-WEB-1/
