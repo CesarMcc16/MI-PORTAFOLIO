@@ -1,11 +1,13 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Consulta recibida — Portafolio César Cardozo</title>
     <link rel="stylesheet" href="estilos.css">
 </head>
+
 <body>
     <header>
         <h1>Consulta de demostración</h1>
@@ -28,28 +30,35 @@
             <p id="resultado">Cargando parámetros…</p>
 
             <h3>Explicación</h3>
-            <p>Al enviar el formulario en <code>index.html</code> con <code>method="get"</code> y <code>action="consulta.html"</code>, el navegador construye una URL como:</p>
+            <p>Al enviar el formulario en <code>index.html</code> con <code>method="get"</code> y
+                <code>action="consulta.html"</code>, el navegador construye una URL como:</p>
             <pre><code>consulta.html?proyecto=login-api&tema=apis</code></pre>
             <p>Cada par <code>clave=valor</code> corresponde a un control del formulario:</p>
             <ul>
-                <li><strong>proyecto</strong> → viene del <code>&lt;select name="proyecto"&gt;</code> (el proyecto elegido)</li>
-                <li><strong>tema</strong> → viene del <code>&lt;select name="tema"&gt;</code> (el tema de interés elegido)</li>
+                <li><strong>proyecto</strong> → viene del <code>&lt;select name="proyecto"&gt;</code> (el proyecto
+                    elegido)</li>
+                <li><strong>tema</strong> → viene del <code>&lt;select name="tema"&gt;</code> (el tema de interés
+                    elegido)</li>
             </ul>
 
             <h3>¿Qué pasaría con <code>POST</code>?</h3>
             <p>Si el formulario usara <code>method="post"</code>:</p>
             <ul>
-                <li>Los valores <strong>no aparecerían en la URL</strong>; viajarían en el cuerpo de la petición HTTP (<code>request body</code>).</li>
-                <li>El servidor (Node, PHP, Python, etc.) los leería desde <code>req.body</code>, <code>$_POST</code>, <code>request.form</code>, etc.</li>
-                <li>Para guardarlos, el servidor debería: validar y sanitizar la entrada, y luego persistirlos en una base de datos, archivo, o enviarlos por email/API.</li>
-                <li><code>POST</code> es apropiado cuando la acción modifica estado (crear registro, enviar mensaje), mientras que <code>GET</code> sirve para consultas idempotentes (búsquedas, filtros).</li>
+                <li>Los valores <strong>no aparecerían en la URL</strong>; viajarían en el cuerpo de la petición HTTP
+                    (<code>request body</code>).</li>
+                <li>El servidor (Node, PHP, Python, etc.) los leería desde <code>req.body</code>, <code>$_POST</code>,
+                    <code>request.form</code>, etc.</li>
+                <li>Para guardarlos, el servidor debería: validar y sanitizar la entrada, y luego persistirlos en una
+                    base de datos, archivo, o enviarlos por email/API.</li>
+                <li><code>POST</code> es apropiado cuando la acción modifica estado (crear registro, enviar mensaje),
+                    mientras que <code>GET</code> sirve para consultas idempotentes (búsquedas, filtros).</li>
             </ul>
         </section>
     </main>
 
     <footer>
         <p><a href="index.html">← Volver al portafolio</a></p>
-        <p>&copy; 2026 César Manuel Cardozo. Portafolio para <em>Programación Web Básica</em> – Aula Abierta.</p>
+        <p>&copy; 2026 César Manuel Cardozo. Portafolio para <em>Programación Web Básica</em>.</p>
     </footer>
 
     <script>
@@ -83,4 +92,5 @@
         }
     </script>
 </body>
+
 </html>
