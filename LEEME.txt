@@ -114,7 +114,7 @@ GET sirve para consultas idempotentes (búsquedas, filtros, esta demo).
 --------------------------------------------------------------------
 7. DESPLIEGUE EN GITHUB PAGES
 --------------------------------------------------------------------
-1. Subir repo a GitHub (rama main) — ya en https://github.com/CesarMcc16/TALLER-FINAL-DISE-O-WEB-1
+1. Subir repo a GitHub (rama main) — ya en https://github.com/CesarMcc16/MI-PORTAFOLIO
 2. Settings → Pages → Source: "Deploy from a branch" → Branch: main / (root)
 3. Sitio disponible en: https://cesarmcc16.github.io/MI-PORTAFOLIO/
 4. Verificar que index.html, consulta.html y assets cargan correctamente
@@ -123,8 +123,8 @@ GET sirve para consultas idempotentes (búsquedas, filtros, esta demo).
 8. PROYECTOS ENLAZADOS (repositorios externos)
 --------------------------------------------------------------------
 - Sistema Login + API REST:     https://github.com/CesarMcc16/login-proyecto-API
-- ENVIAPYTHON (Python CLI):     https://github.com/CesarMcc16/Envia-python
-- Citas Médicas Frontend:       https://github.com/CesarMcc16/citas-medicas
+- ENVIAPYTHON (Python CLI):     https://github.com/CesarMcc16/enviapython-cli
+- Citas Médicas Frontend:       https://github.com/CesarMcc16/citas-medicas-frontend
 
 
 --------------------------------------------------------------------
