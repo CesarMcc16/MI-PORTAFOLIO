@@ -116,23 +116,16 @@ GET sirve para consultas idempotentes (búsquedas, filtros, esta demo).
 --------------------------------------------------------------------
 1. Subir repo a GitHub (rama main) — ya en https://github.com/CesarMcc16/TALLER-FINAL-DISE-O-WEB-1
 2. Settings → Pages → Source: "Deploy from a branch" → Branch: main / (root)
-3. Sitio disponible en: https://cesarmcc16.github.io/TALLER-FINAL-DISE-O-WEB-1/
+3. Sitio disponible en: https://cesarmcc16.github.io/MI-PORTAFOLIO/
 4. Verificar que index.html, consulta.html y assets cargan correctamente
 
 --------------------------------------------------------------------
 8. PROYECTOS ENLAZADOS (repositorios externos)
 --------------------------------------------------------------------
 - Sistema Login + API REST:     https://github.com/CesarMcc16/login-proyecto-API
-- ENVIAPYTHON (Python CLI):     https://github.com/CesarMcc16/enviapython-cli
-- Citas Médicas Frontend:       https://github.com/CesarMcc16/citas-medicas-frontend
+- ENVIAPYTHON (Python CLI):     https://github.com/CesarMcc16/Envia-python
+- Citas Médicas Frontend:       https://github.com/CesarMcc16/citas-medicas
 
---------------------------------------------------------------------
-9. PENDIENTES ANTES DE ENTREGA (22 dic)
---------------------------------------------------------------------
-- [ ] Grabar audio real media/decision-diseno.wav (20s explicando decisión de diseño)
-- [ ] Test final: clonar repo en carpeta nueva → abrir index.html → recorrer con Tab → probar formulario vacío y completo → redimensionar a 375px → anotar observaciones aquí
-- [ ] Commit final + push a main
-- [ ] Entregar URL del repositorio: https://github.com/CesarMcc16/TALLER-FINAL-DISE-O-WEB-1
 
 --------------------------------------------------------------------
 Fin de LEEME.txt
