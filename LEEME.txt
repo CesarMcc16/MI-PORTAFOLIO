@@ -4,7 +4,7 @@ PORTAFOLIO WEB — NOTA DE PRUEBAS
 Estudiante: César Manuel Cardozo
 Curso: Programación Web Básica – Aula Abierta
 Entrega: 22 de diciembre de 2026
-Repositorio: https://github.com/CesarMcc/TALLER-FINAL-DISE-O-WEB-1
+Repositorio: https://github.com/CesarMcc16/TALLER-FINAL-DISE-O-WEB-1
 
 --------------------------------------------------------------------
 1. ESTRUCTURA DEL REPOSITORIO
@@ -15,11 +15,16 @@ TALLER-FINAL-DISE-O-WEB-1/
 ├── LEEME.txt               # Esta nota de pruebas
 ├── estilos.css             # Hoja de estilos externa
 ├── img/
-│   ├── evidencia-proyecto.png      # Captura Sistema Gestión Académica
-│   ├── evidencia-buscam.png        # Captura BUS CAM
-│   └── evidencia-portafolio.png    # Captura portafolio en móvil 375px
+│   ├── login-poster.jpg    # Poster del video demo (Sistema Login)
+│   ├── envia1.png          # Captura ENVIAPYTHON (consola)
+│   ├── envia2.png          # Captura ENVIAPYTHON (estadísticas)
+│   ├── envia3.png          # Captura ENVIAPYTHON (menú)
+│   ├── envia4.png          # Captura ENVIAPYTHON (registro)
+│   └── evidencia-citas-frontend.svg  # Captura dashboard citas médicas
 └── media/
-    └── decision-diseno.wav         # Audio explicativo (decisión de diseño)
+    ├── decision-diseno.wav      # Audio explicativo (placeholder 1s)
+    ├── video-api.mp4            # Video demo Sistema Login (MP4)
+    └── video-api.webm           # Video demo Sistema Login (WebM)
 
 Todos los recursos usan rutas relativas. El sitio es 100% estático.
 
@@ -29,17 +34,17 @@ Todos los recursos usan rutas relativas. El sitio es 100% estático.
 Al enviar el formulario en index.html (method="get", action="consulta.html"),
 el navegador construye una URL como:
 
-    consulta.html?proyecto=buscam&tema=apis
+    consulta.html?proyecto=login-api&tema=apis
 
 Parte de la dirección que empieza por "?":
-    ?proyecto=buscam&tema=apis
+    ?proyecto=login-api&tema=apis
 
 Explicación de cada par clave=valor:
 
-  • proyecto=buscam
+  • proyecto=login-api
     → Proviene del control <select name="proyecto" id="proyecto">
-    → Valor seleccionado: "buscam" (BUS CAM — API REST + Documentación)
-    → Otras opciones: "gestion-academica", "portafolio"
+    → Valor seleccionado: "login-api" (Sistema Login + API REST — Principal)
+    → Otras opciones: "enviapython", "citas-frontend"
 
   • tema=apis
     → Proviene del control <select name="tema" id="tema">
@@ -76,10 +81,10 @@ GET sirve para consultas idempotentes (búsquedas, filtros, esta demo).
 --------------------------------------------------------------------
 [ ] Clonado el repositorio en carpeta nueva y abierto index.html → OK
 [ ] Navegación por teclado (Tab) por todo el sitio → OK
-[ ] Foco visible en enlaces, botones, selects, summary, imagenes → OK
+[ ] Foco visible en enlaces, botones, selects, summary, imágenes → OK
 [ ] Menú: 5 enlaces internos funcionan (perfil, formación, habilidades, proyectos, consulta) → OK
 [ ] Evidencia de cada proyecto: enlaces abren capturas en nueva pestaña → OK
-[ ] Audio: controles visibles, reproduce, transcripción en <details> → OK
+[ ] Video: controles visibles, reproduce, poster visible, transcripción en <details> → OK
 [ ] Formulario vacío: validación nativa muestra mensaje en selects requeridos → OK
 [ ] Formulario completo: envía a consulta.html, muestra parámetros en página → OK
 [ ] Vista móvil (375px DevTools): texto y medios caben, tabla tiene scroll horizontal contenido → OK
@@ -92,11 +97,11 @@ GET sirve para consultas idempotentes (búsquedas, filtros, esta demo).
 5. CORRECCIONES APLICADAS
 --------------------------------------------------------------------
 - Añadido wrapper .table-wrapper para limitar scroll horizontal a la tabla en móvil
-- Añadido <details>/<summary> para transcripción del audio (accesible)
+- Añadido <details>/<summary> para transcripción del video (accesible)
 - Incluido prefers-color-scheme para modo oscuro automático
 - Focus visible global con outline 3px color --color-focus (ámbar #f59e0b)
 - Imágenes informativas con alt descriptivo y width/height para evitar layout shift
-- Audio WAV como placeholder (reemplazar por grabación real de ~20s)
+- Video MP4 + WebM con poster, controles nativos y transcripción
 - Formulario con novalidate para control manual pero required nativo activo
 - Paleta de colores propia (azul #2563eb, ámbar #f59e0b foco) con variables CSS
 - Tipografía system-ui (sin fuentes externas, rendimiento máximo)
@@ -107,8 +112,9 @@ GET sirve para consultas idempotentes (búsquedas, filtros, esta demo).
 --------------------------------------------------------------------
 - Tipografía: system-ui (fuentes del sistema, sin descarga externa)
 - Colores: paleta propia (--color-primary #2563eb, --color-focus #f59e0b)
-- Imágenes: capturas propias de los 3 proyectos (PNG, pendientes de añadir reales)
+- Imágenes: capturas propias de los 3 proyectos (PNG/SVG)
 - Audio: WAV generado como placeholder (silencio 1s, 44.1kHz, 16-bit, mono)
+- Video: MP4/WebM grabado con OBS/Grabadora Xbox (demo Sistema Login)
 - Normalize/Reset: CSS propio mínimo (box-sizing, márgenes)
 - Iconos: ninguno (solo texto, sin dependencias)
 - Estructura y requisitos: enunciado "Taller evaluativo Portafolio CV" – Aula Abierta
@@ -116,21 +122,25 @@ GET sirve para consultas idempotentes (búsquedas, filtros, esta demo).
 --------------------------------------------------------------------
 7. DESPLIEGUE EN GITHUB PAGES
 --------------------------------------------------------------------
-1. Subir repo a GitHub (rama main) — ya en https://github.com/CesarMcc/TALLER-FINAL-DISE-O-WEB-1
+1. Subir repo a GitHub (rama main) — ya en https://github.com/CesarMcc16/TALLER-FINAL-DISE-O-WEB-1
 2. Settings → Pages → Source: "Deploy from a branch" → Branch: main / (root)
-3. Sitio disponible en: https://cesarmcc.github.io/TALLER-FINAL-DISE-O-WEB-1/
+3. Sitio disponible en: https://cesarmcc16.github.io/TALLER-FINAL-DISE-O-WEB-1/
 4. Verificar que index.html, consulta.html y assets cargan correctamente
 
 --------------------------------------------------------------------
-8. PENDIENTES ANTES DE ENTREGA (22 dic)
+8. PROYECTOS ENLAZADOS (repositorios externos)
 --------------------------------------------------------------------
-- [ ] Reemplazar img/evidencia-proyecto.png por captura real del sistema académico
-- [ ] Reemplazar img/evidencia-buscam.png por captura real de BUS CAM
-- [ ] Reemplazar img/evidencia-portafolio.png por captura real del portafolio en 375px
+- Sistema Login + API REST:     https://github.com/CesarMcc16/login-proyecto-API
+- ENVIAPYTHON (Python CLI):     https://github.com/CesarMcc16/enviapython-cli
+- Citas Médicas Frontend:       https://github.com/CesarMcc16/citas-medicas-frontend
+
+--------------------------------------------------------------------
+9. PENDIENTES ANTES DE ENTREGA (22 dic)
+--------------------------------------------------------------------
 - [ ] Grabar audio real media/decision-diseno.wav (20s explicando decisión de diseño)
 - [ ] Test final: clonar repo en carpeta nueva → abrir index.html → recorrer con Tab → probar formulario vacío y completo → redimensionar a 375px → anotar observaciones aquí
 - [ ] Commit final + push a main
-- [ ] Entregar URL del repositorio: https://github.com/CesarMcc/TALLER-FINAL-DISE-O-WEB-1
+- [ ] Entregar URL del repositorio: https://github.com/CesarMcc16/TALLER-FINAL-DISE-O-WEB-1
 
 --------------------------------------------------------------------
 Fin de LEEME.txt
